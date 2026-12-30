@@ -7,6 +7,8 @@ Firmware **v2.0.0**, which runs on the **IR Sensor Ring (v1)** and **Laser Dista
 - **Source code:** [github.com/advancedbotworks/abw-sensors](https://github.com/advancedbotworks/abw-sensors)
 - **Download:** [v2.0.0 release](https://github.com/advancedbotworks/abw-sensors/releases/tag/v2.0.0)
 
+Some earlier IR Sensor Rings came with firmware **v1.0.0**, which is under the same licence. Its source code is at [github.com/advancedbotworks/abw-ir-ring](https://github.com/advancedbotworks/abw-ir-ring).
+
 ## Third-party software
 
 Firmware v2.0.0 includes the following open-source software. The full licence texts are in [THIRD_PARTY_NOTICES.md](https://github.com/advancedbotworks/abw-sensors/blob/main/THIRD_PARTY_NOTICES.md).

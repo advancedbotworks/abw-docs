@@ -20,7 +20,7 @@ Download and install the **Arduino IDE 2.3.4 or later** from [arduino.cc/en/soft
 ## 3. Install the ABW library
 
 !!! info "Current release: v2.0.0"
-    These steps are for **firmware library v2.0.0**, the version installed on all sensors sold so far. The [changelog](../changelog.md) lists what each version changes.
+    These steps install **firmware v2.0.0**. Some earlier IR Sensor Rings came with v1.0.0, and you can update them to v2.0.0 in the same way. The [changelog](../changelog.md) lists what each version changes.
 
 1. Go to [the v2.0.0 release page](https://github.com/advancedbotworks/abw-sensors/releases/tag/v2.0.0) and download **Source code (zip)**.
 2. In the Arduino IDE, choose **Sketch → Include Library → Add .ZIP Library…** and select the ZIP you downloaded.

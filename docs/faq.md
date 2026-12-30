@@ -67,13 +67,13 @@ Can't find your answer here? See [Support](support.md).
     Usually not. Sensors come with working firmware installed. Update only if a new release fixes something you need, or if we ask you to. See [Updating firmware](firmware/updating.md).
 
 ??? question "Which firmware version is on my sensor?"
-    Every sensor sold so far runs **firmware library v2.0.0**. The [changelog](changelog.md) lists what each version changes.
+    It depends on the sensor. **IR Sensor Rings** came with **v1.0.0** or **v2.0.0**, depending on when you bought yours. **Laser Distance Sensor Arrays** came with **v2.0.0**. The [changelog](changelog.md) lists what each version changes.
 
 ??? question "Will updating the firmware void my warranty?"
     No. Installing official ABW firmware, or your own build of the v2.0.0 source code, over USB doesn't affect your warranty. If something goes wrong, reinstall the official firmware using [Updating firmware](firmware/updating.md).
 
 ??? question "Can I change the firmware myself?"
-    For the v1 sensors on firmware v2.0.0, yes. That version is open source under the GPL-3.0, and its [source code](https://github.com/advancedbotworks/abw-sensors/releases/tag/v2.0.0) is on GitHub.
+    Yes, for versions 1.0.0 and 2.0.0. Both are open source under the GPL-3.0, and the source code is on GitHub: [v2.0.0](https://github.com/advancedbotworks/abw-sensors/releases/tag/v2.0.0) and [v1.0.0](https://github.com/advancedbotworks/abw-ir-ring) (IR Sensor Ring only).
 
 ## Omni-wheels
 
